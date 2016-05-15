@@ -1,1 +1,1 @@
-Welcome to the smarthome wiki!
+Drawing sources: https://www.draw.io/
