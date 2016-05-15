@@ -16,7 +16,7 @@
 * видеонаблюдение 
 * уведомления о событиях через интернет (логи)
 
-![](http://img.prntscr.com/img?url=http://i.imgur.com/n8SXKcK.png)
+![](http://img.prntscr.com/img?url=http://i.imgur.com/cfsEXUh.png)
 
 ## Климат
 * управление кондиционером (температура + CO2)
