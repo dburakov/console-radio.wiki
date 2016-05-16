@@ -2,6 +2,7 @@
 - Пульт кнопочный универсальный PB211 + Силовой блок SN111-200 http://www.noo.com.by/nabor-1-PU212-1-SN111-200.html (40$)
 
 Датчики движения/хлопковые выключатели 
+- http://ru.aliexpress.com/item/Mini-Battery-Powered-Wireless-Motion-Activated-Sensor-Wall-LED-Night-Light-for-Emergency/32618598333.html (4$)
 
 Управляемые жалюзи
 - aliexpress (60$)
