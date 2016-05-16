@@ -5,7 +5,7 @@
 - http://ru.aliexpress.com/item/Mini-Battery-Powered-Wireless-Motion-Activated-Sensor-Wall-LED-Night-Light-for-Emergency/32618598333.html (4$)
 
 Управляемые жалюзи
-- aliexpress (60$)
+- http://ru.aliexpress.com/item/DC-25mm-tubular-curtain-motor-for-blinds/2029051182.html (60$)
 
 CPU 
 - Ethernet-шлюз PR1132 http://www.noo.com.by/Ethernet_PR1132.html (130$)
