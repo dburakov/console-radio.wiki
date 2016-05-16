@@ -4,6 +4,7 @@
 Датчики движения/хлопковые выключатели 
 
 Управляемые жалюзи
+- aliexpress (60$)
 
 CPU 
 - Ethernet-шлюз PR1132 http://www.noo.com.by/Ethernet_PR1132.html (130$)
